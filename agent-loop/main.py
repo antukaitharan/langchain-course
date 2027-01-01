@@ -100,5 +100,5 @@ def run_agent(question: str):
 if __name__ == "__main__":
     #print("Hello Langchain Agent (.bind_tools)!")
 
-    result=run_agent("What is the price of a laptop after applying a gol discount?")
+    result=run_agent("What is the price of a laptop after applying a gold discount?")
     print("\nReturned Result:", result)
